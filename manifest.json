@@ -5,6 +5,6 @@
 	"minAppVersion": "1.0.0",
 	"description": "Convert Supernote .note files to PDF directly in Obsidian with a clean search interface.",
 	"author": "dps",
-	"authorUrl": "https://github.com/dps",
+	"authorUrl": "https://github.com/dpshade",
 	"isDesktopOnly": false
 }

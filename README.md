@@ -74,7 +74,7 @@ This plugin connects directly to your Supernote device over your local network. 
 
 ## Support
 
-For bug reports, feature requests, or questions, please visit the [GitHub repository](https://github.com/dps/supernote-pdf-plugin).
+For bug reports, feature requests, or questions, please visit the [GitHub repository](https://github.com/dpshade/supernote-pdf-plugin).
 
 ## License
 
